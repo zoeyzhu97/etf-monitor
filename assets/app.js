@@ -161,7 +161,12 @@ async function renderEtfSection(conf) {
       continue;
     }
     const last = rows[rows.length - 1];
-    title.querySelector(".chart-latest").textContent = `最新 ${last.date}`;
+    const latest = title.querySelector(".chart-latest");
+    latest.textContent = `最新 ${last.date} · ${fmt(last.total_shares_yi)} 亿份`;
+    const previous = rows.at(-2);
+    if (previous) {
+      latest.before(el("span", "chart-latest", `${previous.date} · ${fmt(previous.total_shares_yi)} 亿份`));
+    }
     title.querySelector(".latest-btn").setAttribute("aria-label", `${etf.name}回到最新日期`);
     title.querySelector(".all-btn").setAttribute("aria-label", `${etf.name}显示全部历史`);
     const base = etf.huijin_shares_yi;
@@ -245,14 +250,8 @@ async function renderEtfSection(conf) {
       ],
       xAxis: { type: "category", data: rows.map(r => r.date), triggerEvent: true,
                axisLabel: {
-                 color: AXIS, hideOverlap: true,
-                 showMinLabel: true, showMaxLabel: true,
-                 interval: (_index, value) => {
-                   if (value === rows[zoomStartIndex].date || value === last.date) return true;
-                   const month = Number(value.slice(5, 7));
-                   const day = Number(value.slice(8, 10));
-                   return month % 2 === 0 && day <= 3;
-                 }
+                 color: AXIS, interval: "auto",
+                 showMinLabel: true, showMaxLabel: true
                },
                axisLine: { lineStyle: { color: GRIDLINE } } },
       yAxis: { type: "value", scale: true, name: "亿份",
