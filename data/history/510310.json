@@ -4540,5 +4540,11 @@
     "total_shares_yi": 320.15,
     "source": "sse_official_shares",
     "verified": true
+  },
+  {
+    "date": "2026-12-04",
+    "total_shares_yi": 336.79,
+    "source": "sse_official_shares",
+    "verified": true
   }
 ]
