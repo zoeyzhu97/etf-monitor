@@ -2,7 +2,7 @@
   "schema_version": 2,
   "market_scope": "CN",
   "market_scope_label": "仅中国大陆A股",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "data_explanation": {
     "official_szse_etf": "159919嘉实沪深300ETF每日总份额来自深交所基金规模报表",
     "baseline": "2025-12-31定期报告持仓参考线；6只ETF有可比较基线",
@@ -13,8 +13,8 @@
     "label": "信号尚未共同收敛",
     "plain": "四个模型没有至少3个同向，最诚实的结论是继续观察。",
     "counts": {
-      "support": 1,
-      "risk": 2,
+      "support": 2,
+      "risk": 1,
       "neutral": 1
     },
     "rule": "至少3/4个模型同向才称为共同收敛"
@@ -23,16 +23,16 @@
     {
       "id": "share_flow",
       "name": "模型1 · ETF份额流向",
-      "vote": "risk",
-      "title": "多数ETF总份额减少",
-      "explanation": "8/8只ETF最近一条有效记录减少，合计约减少26.1亿份。若连续多日发生，才值得提高警惕。",
+      "vote": "support",
+      "title": "多数ETF总份额增加",
+      "explanation": "7/8只ETF最近一条有效记录增加，合计约增加11.1亿份。它说明市场净申购偏强，但不能证明买方就是国家队。",
       "metrics": {
         "comparable_etfs": 8,
-        "rising_etfs": 0,
-        "falling_etfs": 8,
-        "net_change_yi": -26.06,
-        "latest_date": "2026-12-09",
-        "earliest_latest_date": "2026-12-09",
+        "rising_etfs": 7,
+        "falling_etfs": 1,
+        "net_change_yi": 11.07,
+        "latest_date": "2026-12-10",
+        "earliest_latest_date": "2026-12-10",
         "latest_verified": 8,
         "latest_total": 8,
         "streak_intervals": 3,
@@ -49,37 +49,37 @@
       "explanation": "上证、深证、科创50没有形成统一趋势，仍处于观察区。",
       "metrics": {
         "000001": {
-          "date": "2026-12-09",
-          "close": 3635.07,
-          "ma20": 3598.86,
-          "ma60": 3715.0,
+          "date": "2026-12-10",
+          "close": 3652.71,
+          "ma20": 3598.7,
+          "ma60": 3710.02,
           "above_ma20": true,
           "above_ma60": false,
-          "return20": -0.0124,
-          "drawdown120": -0.1268,
-          "volatility20": 0.1886
+          "return20": -0.0009,
+          "drawdown120": -0.1226,
+          "volatility20": 0.1881
         },
         "399001": {
-          "date": "2026-12-09",
-          "close": 10667.45,
-          "ma20": 10692.31,
-          "ma60": 11747.49,
-          "above_ma20": false,
+          "date": "2026-12-10",
+          "close": 10795.1,
+          "ma20": 10672.17,
+          "ma60": 11698.68,
+          "above_ma20": true,
           "above_ma60": false,
-          "return20": -0.0634,
-          "drawdown120": -0.3485,
-          "volatility20": 0.3779
+          "return20": -0.036,
+          "drawdown120": -0.3407,
+          "volatility20": 0.3778
         },
         "000688": {
-          "date": "2026-12-09",
-          "close": 1381.0,
-          "ma20": 1298.29,
-          "ma60": 1377.2,
+          "date": "2026-12-10",
+          "close": 1387.14,
+          "ma20": 1302.16,
+          "ma60": 1373.99,
           "above_ma20": true,
           "above_ma60": true,
-          "return20": 0.062,
-          "drawdown120": -0.3745,
-          "volatility20": 0.6823
+          "return20": 0.059,
+          "drawdown120": -0.3717,
+          "volatility20": 0.6822
         }
       }
     },
@@ -141,7 +141,7 @@
     "formula_version": "1.0",
     "definition": "连续=最近3个相邻更新间隔；每项25分，三项同时满足再加25分。",
     "market_risk": {
-      "score": 36,
+      "score": 28,
       "level": "中",
       "alert": false,
       "components": [
@@ -153,9 +153,9 @@
         },
         {
           "label": "指数同时跌破20日和60日均线",
-          "points": 8,
+          "points": 0,
           "max": 25,
-          "detail": "1/3个指数"
+          "detail": "0/3个指数"
         },
         {
           "label": "恐慌压力",
@@ -220,7 +220,7 @@
           "label": "ETF与指数日期及时",
           "points": 30,
           "max": 30,
-          "detail": "最旧数据滞后1天"
+          "detail": "日期齐全"
         },
         {
           "label": "持仓参考线在120天内",
@@ -239,11 +239,11 @@
   },
   "two_sided": {
     "buy_side": {
-      "label": "买入/承接侧满足 0/3 项",
+      "label": "买入/承接侧满足 1/3 项",
       "checks": [
         {
           "label": "多数ETF份额增加",
-          "met": false
+          "met": true
         },
         {
           "label": "多数指数站上20日与60日均线",
@@ -257,11 +257,11 @@
       "meaning": "3项同时满足才属于较完整的右侧修复组合；即使满足，也不能确认买方身份或保证上涨。"
     },
     "sell_side": {
-      "label": "卖出/风险侧满足 2/3 项",
+      "label": "卖出/风险侧满足 1/3 项",
       "checks": [
         {
           "label": "多数ETF份额减少",
-          "met": true
+          "met": false
         },
         {
           "label": "多数指数跌破20日与60日均线",
@@ -279,7 +279,7 @@
   "action_guide": {
     "level": "等待级：证据不足",
     "why": [
-      "多数ETF总份额减少",
+      "多数ETF总份额增加",
       "三大指数趋势有分歧"
     ],
     "checklist": [
