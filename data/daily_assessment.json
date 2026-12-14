@@ -2,7 +2,7 @@
   "schema_version": 2,
   "market_scope": "CN",
   "market_scope_label": "仅中国大陆A股",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "data_explanation": {
     "official_szse_etf": "159919嘉实沪深300ETF每日总份额来自深交所基金规模报表",
     "baseline": "2025-12-31定期报告持仓参考线；6只ETF有可比较基线",
@@ -25,19 +25,19 @@
       "name": "模型1 · ETF份额流向",
       "vote": "support",
       "title": "多数ETF总份额增加",
-      "explanation": "8/8只ETF最近一条有效记录增加，合计约增加35.6亿份。它说明市场净申购偏强，但不能证明买方就是国家队。",
+      "explanation": "5/8只ETF最近一条有效记录增加，合计约增加19.1亿份。它说明市场净申购偏强，但不能证明买方就是国家队。",
       "metrics": {
         "comparable_etfs": 8,
-        "rising_etfs": 8,
-        "falling_etfs": 0,
-        "net_change_yi": 35.61,
-        "latest_date": "2026-12-11",
-        "earliest_latest_date": "2026-12-11",
+        "rising_etfs": 5,
+        "falling_etfs": 3,
+        "net_change_yi": 19.12,
+        "latest_date": "2026-12-14",
+        "earliest_latest_date": "2026-12-14",
         "latest_verified": 8,
         "latest_total": 8,
         "streak_intervals": 3,
         "streak_comparable_etfs": 8,
-        "consecutive_inflow_etfs": 0,
+        "consecutive_inflow_etfs": 4,
         "consecutive_outflow_etfs": 0
       }
     },
@@ -49,37 +49,37 @@
       "explanation": "上证、深证、科创50没有形成统一趋势，仍处于观察区。",
       "metrics": {
         "000001": {
-          "date": "2026-12-11",
-          "close": 3629.1,
-          "ma20": 3598.44,
-          "ma60": 3704.93,
+          "date": "2026-12-14",
+          "close": 3632.59,
+          "ma20": 3599.94,
+          "ma60": 3700.67,
           "above_ma20": true,
           "above_ma60": false,
-          "return20": -0.0014,
-          "drawdown120": -0.1283,
-          "volatility20": 0.1883
+          "return20": 0.0083,
+          "drawdown120": -0.1274,
+          "volatility20": 0.1857
         },
         "399001": {
-          "date": "2026-12-11",
-          "close": 10684.36,
-          "ma20": 10657.95,
-          "ma60": 11649.8,
+          "date": "2026-12-14",
+          "close": 10748.88,
+          "ma20": 10660.85,
+          "ma60": 11604.42,
           "above_ma20": true,
           "above_ma60": false,
-          "return20": -0.0259,
-          "drawdown120": -0.3474,
-          "volatility20": 0.373
+          "return20": 0.0054,
+          "drawdown120": -0.3435,
+          "volatility20": 0.363
         },
         "000688": {
-          "date": "2026-12-11",
-          "close": 1347.97,
-          "ma20": 1305.57,
-          "ma60": 1370.3,
+          "date": "2026-12-14",
+          "close": 1333.12,
+          "ma20": 1311.54,
+          "ma60": 1366.63,
           "above_ma20": true,
           "above_ma60": false,
-          "return20": 0.0534,
-          "drawdown120": -0.3895,
-          "volatility20": 0.685
+          "return20": 0.0984,
+          "drawdown120": -0.3962,
+          "volatility20": 0.658
         }
       }
     },
@@ -172,15 +172,15 @@
       ]
     },
     "repair_readiness": {
-      "score": 0,
+      "score": 12,
       "level": "弱",
       "alert": false,
       "components": [
         {
           "label": "ETF连续3个更新间隔增加",
-          "points": 0,
+          "points": 12,
           "max": 25,
-          "detail": "0/8只可比ETF"
+          "detail": "4/8只可比ETF"
         },
         {
           "label": "指数同时站上20日和60日均线",
@@ -220,13 +220,13 @@
           "label": "ETF与指数日期及时",
           "points": 30,
           "max": 30,
-          "detail": "最旧数据滞后1天"
+          "detail": "日期齐全"
         },
         {
           "label": "持仓参考线在120天内",
           "points": 0,
           "max": 30,
-          "detail": "已346天"
+          "detail": "已348天"
         }
       ]
     },
