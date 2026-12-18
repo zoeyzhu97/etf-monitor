@@ -2,7 +2,7 @@
   "schema_version": 2,
   "market_scope": "CN",
   "market_scope_label": "仅中国大陆A股",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "data_explanation": {
     "official_szse_etf": "159919嘉实沪深300ETF每日总份额来自深交所基金规模报表",
     "baseline": "2025-12-31定期报告持仓参考线；6只ETF有可比较基线",
@@ -28,11 +28,11 @@
       "explanation": "各ETF有增有减，暂时不能从份额流向得到统一方向。",
       "metrics": {
         "comparable_etfs": 8,
-        "rising_etfs": 4,
-        "falling_etfs": 4,
-        "net_change_yi": 6.16,
-        "latest_date": "2026-12-17",
-        "earliest_latest_date": "2026-12-17",
+        "rising_etfs": 3,
+        "falling_etfs": 5,
+        "net_change_yi": 29.25,
+        "latest_date": "2026-12-18",
+        "earliest_latest_date": "2026-12-18",
         "latest_verified": 8,
         "latest_total": 8,
         "streak_intervals": 3,
@@ -49,37 +49,37 @@
       "explanation": "上证、深证、科创50没有形成统一趋势，仍处于观察区。",
       "metrics": {
         "000001": {
-          "date": "2026-12-17",
-          "close": 3616.04,
-          "ma20": 3605.73,
-          "ma60": 3687.75,
+          "date": "2026-12-18",
+          "close": 3619.74,
+          "ma20": 3610.03,
+          "ma60": 3683.48,
           "above_ma20": true,
           "above_ma60": false,
-          "return20": 0.0107,
-          "drawdown120": -0.1224,
-          "volatility20": 0.1847
+          "return20": 0.0243,
+          "drawdown120": -0.1198,
+          "volatility20": 0.1787
         },
         "399001": {
-          "date": "2026-12-17",
-          "close": 10813.23,
-          "ma20": 10686.36,
-          "ma60": 11475.49,
+          "date": "2026-12-18",
+          "close": 10722.55,
+          "ma20": 10709.67,
+          "ma60": 11430.7,
           "above_ma20": true,
           "above_ma60": false,
-          "return20": 0.0217,
-          "drawdown120": -0.3384,
-          "volatility20": 0.3613
+          "return20": 0.0455,
+          "drawdown120": -0.3383,
+          "volatility20": 0.3442
         },
         "000688": {
-          "date": "2026-12-17",
-          "close": 1340.12,
-          "ma20": 1325.93,
-          "ma60": 1355.48,
+          "date": "2026-12-18",
+          "close": 1343.9,
+          "ma20": 1331.57,
+          "ma60": 1351.11,
           "above_ma20": true,
           "above_ma60": false,
-          "return20": 0.0546,
-          "drawdown120": -0.393,
-          "volatility20": 0.6541
+          "return20": 0.0916,
+          "drawdown120": -0.3913,
+          "volatility20": 0.6419
         }
       }
     },
@@ -226,7 +226,7 @@
           "label": "持仓参考线在120天内",
           "points": 0,
           "max": 30,
-          "detail": "已351天"
+          "detail": "已352天"
         }
       ]
     },

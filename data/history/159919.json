@@ -4600,5 +4600,11 @@
     "total_shares_yi": 213.38,
     "source": "szse_official",
     "verified": true
+  },
+  {
+    "date": "2026-12-18",
+    "total_shares_yi": 213.12,
+    "source": "szse_official",
+    "verified": true
   }
 ]
